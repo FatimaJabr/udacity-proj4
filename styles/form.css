@@ -1,0 +1,30 @@
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+label {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+input[type="submit"] {
+  padding: 10px;
+  background-color: gray;
+  border: none;
+  border-radius: 0.5rem;
+  color: white;
+  margin-top: 10px;
+}
